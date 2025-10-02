@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "r9rg3EeuPXnqEOHqEc9YOQeNKM7nn12oGtFAysECkdU=",
+  "Source": "Slap-api-gateway",
+  "BasePath": "_content/Slap-api-gateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
